@@ -17,5 +17,5 @@ Contrast coding translates categorical predictors into numeric columns that line
 
 ### Resources
 
-- [Reference](./man/README.md): Documentation for all exported functions, including usage, arguments, return values, and examples.
-- [Articles](./vignettes/README.md): Examples demonstrating how to use the package for contrast coding.
+- [Reference](./reference/README.md): Documentation for all exported functions, including usage, arguments, return values, and examples.
+- [Articles](./articles/README.md): Examples demonstrating how to use the package for contrast coding.

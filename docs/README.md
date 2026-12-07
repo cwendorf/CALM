@@ -6,21 +6,12 @@
 
 `CALM` is an R package for creating and interpreting contrast codes for linear models. It is an extension of the built-in contrast specifications in R and inspired by Venables's `codingMatrices` package, but it includes codes not available in other packages. In addition to providing contrast specifications, it includes functions for directly converting hypothesized differences (contrasts) into linear model codes (and vice versa).
 
-### Installation
+### Usage
 
-This package is not currently available on CRAN. It can be installed directly from GitHub:
+This package includes the following documentation:
 
-``` r
-if (!requireNamespace("remotes", quietly = TRUE)) install.packages("remotes")
-remotes::install_github("cwendorf/CALM")
-library(CALM)
-```
-
-If you prefer not to install the package, you can load the current functions directly:
-
-```r
-source("https://raw.githubusercontent.com/cwendorf/CALM/main/source-CALM.R")
-```
+- [Reference](./reference/README.md): Documentation for all exported functions, including usage, arguments, and return values.
+- [Articles](./articles/README.md): Examples demonstrating how to use the package.
 
 ### Citation
 

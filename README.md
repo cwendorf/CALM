@@ -30,7 +30,6 @@ source("https://raw.githubusercontent.com/cwendorf/CALM/main/source-CALM.R")
 
 This package includes the following documentation:
 
-- [Introduction](./docs/README.md):  Overview of the package and links to all resources.
 - [Reference](./docs/reference/README.md): Documentation for all exported functions, including usage, arguments, and return values.
 - [Articles](./docs/articles/README.md): Examples demonstrating how to use the package.
 
